@@ -10,9 +10,6 @@ venv/
 # Environment files
 .env
 
-# Model artifacts
-backend/models/*.pkl
-
 # OS / editor
 .DS_Store
 .vscode/
