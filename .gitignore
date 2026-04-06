@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment files
+.env
+
+# Model artifacts
+backend/models/*.pkl
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Streamlit cache
+.streamlit/
+
+# Logs
+*.log

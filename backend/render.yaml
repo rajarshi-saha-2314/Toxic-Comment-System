@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: toxiguard-api
+    env: docker
+    plan: free
+    dockerfilePath: ./backend/Dockerfile
+    autoDeploy: true
